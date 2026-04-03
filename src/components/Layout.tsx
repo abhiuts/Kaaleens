@@ -199,7 +199,7 @@ export default function Layout() {
                 ))}
               </div>
               <div className="p-5 border-t border-stone-200 bg-stone-50">
-                <a href="https://wa.me/919876543210" className="flex items-center justify-center space-x-2 w-full bg-[#25D366] text-white py-3 rounded-md font-medium">
+                <a href="https://wa.me/919810933953" className="flex items-center justify-center space-x-2 w-full bg-[#25D366] text-white py-3 rounded-md font-medium">
                   <MessageCircle size={20} />
                   <span>WhatsApp Us</span>
                 </a>
@@ -260,15 +260,15 @@ export default function Layout() {
               <ul className="space-y-4 text-sm">
                 <li className="flex items-start space-x-3">
                   <MapPin size={18} className="text-[#D4AF37] flex-shrink-0 mt-0.5" />
-                  <span>123 Heritage Loom Street, Jaipur, Rajasthan 302001, India</span>
+                  <span>A106/A, Badarpur, New Delhi 110044, India</span>
                 </li>
                 <li className="flex items-center space-x-3">
                   <Phone size={18} className="text-[#D4AF37] flex-shrink-0" />
-                  <span>+91 98765 43210</span>
+                  <span>+91 98109 33953</span>
                 </li>
                 <li className="flex items-center space-x-3">
                   <Mail size={18} className="text-[#D4AF37] flex-shrink-0" />
-                  <span>hello@kaaleens.com</span>
+                  <span>contact@kaaleens.com</span>
                 </li>
               </ul>
             </div>
@@ -288,7 +288,7 @@ export default function Layout() {
 
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/919876543210" 
+        href="https://wa.me/919810933953" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center"
